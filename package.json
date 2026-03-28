@@ -394,7 +394,7 @@
     "fs-extra": "^9.1.0",
     "hdr-histogram-js": "^3.0.0",
     "highlight.js": "10.5.0",
-    "jdk-utils": "^0.4.4",
+    "jdk-utils": "^0.6.0",
     "jquery": "^3.6.1",
     "lodash": "^4.17.21",
     "react": "^16.14.0",
